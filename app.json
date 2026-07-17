@@ -1,0 +1,18 @@
+{
+  "name": "RecipeAI – AI Powered Smart Recipe Assistant",
+  "description": "RecipeAI is an AI-powered smart recipe assistant that helps users discover personalized recipes, receive step-by-step cooking guidance, and get nutrition insights using IBM watsonx.ai, Granite Models, LangFlow, and Retrieval-Augmented Generation (RAG).",
+  "repository": "https://github.com/pawarshraddha127-rgb/RecipeAI-AI-Powered-Smart-Recipe-Assistant",
+  "website": "https://pawarshraddha127-rgb.github.io/RecipeAI-AI-Powered-Smart-Recipe-Assistant/",
+  "keywords": [
+    "IBM watsonx",
+    "AI",
+    "Recipe Assistant",
+    "Granite",
+    "LangFlow",
+    "RAG",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "license": "MIT"
+}
